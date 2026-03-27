@@ -1,6 +1,7 @@
 # Jupyter Notebook for Zed
 
 Language support for Jupyter Notebook (`.ipynb`) files in the [Zed editor](https://zed.dev).
+The purpose is just to see Notebook overview and make a quick edit
 
 ## Features
 
